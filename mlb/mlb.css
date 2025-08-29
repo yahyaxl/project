@@ -1,0 +1,64 @@
+body{
+    background-image: url(https://64.media.tumblr.com/038c85151d3d6600eb53fceec68b17c5/tumblr_p927mjk1LD1qaqec1o2_540.gif);
+    background-size: cover;
+}
+.navbar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    list-style: none;
+    width: 70%;
+    margin: 0 auto;
+    background-color: crimson ;
+}
+#im{
+    width: 150px;
+}
+.links ul{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    list-style: none;
+}
+.dd{
+    margin: 20px 100px;
+    align-items: center;
+    display: flex;
+    gap: 40px;
+    width: 50%;
+}
+.btn{
+    margin: 300px 200px ;
+    align-items: center;
+    display: flex;
+    gap: 75px;
+    border-radius: 20px;
+     border-radius: 20px;
+
+}
+#i{
+    width: 20px;
+}
+#btn1{
+    background-image: url(https://yi-files.yellowimages.com/products/1014000/1014557/1698737-full.jpg);
+    background-size: cover;
+    margin-left: auto;
+    width: 100px;
+    height: 200px;
+    
+}
+#d{
+    background-color: gold;
+    border-radius: 2Opx;
+    border-color: aliceblue;
+}
+#d2{
+    background-color: gold;
+    border-radius: 2Opx;
+    border-color: aliceblue;
+}
+#d1{
+    background-color: gold;
+    border-radius: 2Opx;
+    border-color: aliceblue;
+}
